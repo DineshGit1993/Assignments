@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    display:grid;
+    place-items: center;
+    font-family: "Roboto", Arial, sans-serif;
+    color: white;
+    background-image: url('https://ik.imagekit.io/rudineshraja/assignment04.jpg');
+    background-size: cover;
+    line-height: 1.6;
+}
+.heading {
+    text-align: center;
+    margin: 20px 0;
+}
+.para{
+    text-align: left;
+    margin-bottom: 20px;
+}
+.quote head{
+    text-align: left;
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin: 20px 0;
+}
+.quote {   
+    margin: 20px 0;
+}
+.btn {
+    display: inline-block;
+    background-color: yellow;
+    color: white;
+    font-weight:700;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+.btn:hover {
+    background-color: #ffcc00;
+}
+.skip-link {
+   text-decoration: underline;
+}
